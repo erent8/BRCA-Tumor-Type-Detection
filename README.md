@@ -454,3 +454,5 @@ Proje hakkında sorularınız için:
 **⚡ Not**: Bu proje eğitim amaçlıdır ve gerçek tıbbi teşhis için kullanılmamalıdır. Her zaman bir sağlık profesyonelinden tavsiye alınmalıdır.
 
 **🎯 Hedef**: Bu proje, makine öğrenmesi tekniklerinin sağlık alanındaki potansiyelini göstermek ve öğrencilere kapsamlı bir ML projesi örneği sunmak amacıyla geliştirilmiştir. 
+
+<!-- last-updated: 2026-12-31 00:29:30 -->
